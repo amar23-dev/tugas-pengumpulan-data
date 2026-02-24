@@ -34,7 +34,7 @@ export default function Dashboard() {
       cancelButtonText: 'Batal',
       background: '#1a1a1a',
       color: '#ffffff'
-    }).then((result) => {
+    }).then((result: any) => {
       if (result.isConfirmed) {
         const newData = data.filter((item) => item.id !== id);
         setData(newData);
